@@ -58,7 +58,7 @@ My first-author research includes <strong>AAAI 2027 (Accept Recommendation)</str
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition</div>
-      <span class="paper-badge">AAAI 2027 · Recommended Accept</span>
+      <span class="paper-badge">AAAI 2027 · Accept</span>
     </div>
     <div class="paper-authors"><strong>Shuai Lyu</strong>, Guoxin Zhang, Ruiling Gao, SiHao He, Ping Zong, Zhonghong Ou, Yifan Zhu</div>
     <div class="paper-meta"><em>AAAI 2027 Conference Submission</em> · Program Committee recommendation: Accept</div>
@@ -69,7 +69,7 @@ My first-author research includes <strong>AAAI 2027 (Accept Recommendation)</str
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">SQL-o1: Automatic Text-to-SQL Program Synthesis via Self-Reward Heuristic Search</div>
-      <span class="paper-badge">TOSEM · Accepted</span>
+      <span class="paper-badge">TOSEM · CCF-A</span>
     </div>
     <div class="paper-authors"><strong>Shuai Lyu*</strong>, <strong>Haoran Luo*</strong>, Ripeng Li, Zhonghong Ou, Yifan Zhu, Tiesunlong Shen</div>
     <div class="paper-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM)</em> · Accepted for publication</div>
