@@ -140,7 +140,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">Satellite-Enabled Edge Intelligence for Climate-Resilient Emergency Mobility: A Survey of On-Orbit Edge Computing</div>
-      <span class="paper-badge">IEEE TITS 2026</span>
+      <span class="paper-badge">IEEE TITS 2026 · CCF-B</span>
     </div>
     <div class="paper-authors">Ping Zong, Zhonghong Ou, Yifan Zhu, Ran An, Qingnan Zhao, Guoxin Zhang, Kaiwen Xue, Zijing Tian, <strong>Shuai Lyu</strong>, et al.</div>
     <div class="paper-meta"><em>IEEE Transactions on Intelligent Transportation Systems</em> · 2026</div>
@@ -166,7 +166,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">Multi-SEA: Multi-stage Semantic Enhancement and Aggregation for Image-Text Retrieval</div>
-      <span class="paper-badge">IPM 2025</span>
+      <span class="paper-badge">IPM 2025 · CCF-B</span>
     </div>
     <div class="paper-authors">Zijing Tian, Zhonghong Ou, Yifan Zhu, <strong>Shuai Lyu</strong>, Hanyu Zhang, Jinghua Xiao, Meina Song</div>
     <div class="paper-meta"><em>Information Processing &amp; Management</em>, 62(5): 104165, 2025</div>
@@ -176,18 +176,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
     </div>
   </article>
 
-  <article class="paper-item">
-    <div class="paper-header">
-      <div class="paper-title">Load Balancing for LLM Traffic via Flow Block</div>
-      <span class="paper-badge">IEEE LCN 2025</span>
-    </div>
-    <div class="paper-authors">Xingyi Li, Yiran Zhang, <strong>Shuai Lyu</strong>, Shangguang Wang</div>
-    <div class="paper-meta"><em>IEEE Conference on Local Computer Networks (LCN 2025)</em></div>
-    <p>Studies flow-block-based load balancing strategies for networked large language model inference traffic.</p>
-    <div class="paper-links">
-      <a href="https://dblp.org/rec/conf/lcn/LiZLW25" target="_blank" rel="noopener noreferrer">Publication record</a>
-    </div>
-  </article>
+
 </div>
 
 <h1 id="-honors-and-awards" class="section-heading awards-list"><span class="section-heading__emoji">🎖</span><span class="section-heading__text">Honors and Awards</span></h1>
