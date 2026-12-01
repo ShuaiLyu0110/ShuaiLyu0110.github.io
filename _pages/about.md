@@ -263,7 +263,8 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
 <h1 id="-academic-service" class="section-heading"><span class="section-heading__emoji">🤝</span><span class="section-heading__text">Academic Service</span></h1>
 
 <ul>
-  <li><strong>Reviewer:</strong> AAAI 2025/2027, ICML 2026, ACM Multimedia 2024/2026, and PRCV.</li>
+  <li><strong>Reviewer:</strong> AAAI 2025/2027, ICML 2026, ACM Multimedia 2024/2026, The Web Conference (WWW) 2026, and PRCV.</li>
+  <li><strong>Area Chair:</strong> CVPR 2027.</li>
   <li><strong>Program Committee Member:</strong> CCKS 2025.</li>
   <li><strong>Additional service:</strong> Phase-2 reviewer for AAAI 2027.</li>
   <li><strong>Social service:</strong> Publicity Committee Member, Ph.D. Student Party Branch, Data Science Center, BUPT.</li>
