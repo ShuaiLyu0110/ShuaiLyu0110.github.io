@@ -58,7 +58,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition</div>
-      <span class="paper-badge">AAAI 2027 · Accepted</span>
+      <span class="paper-badge">AAAI 2027 · CCF-A · Accepted</span>
     </div>
     <div class="paper-authors"><strong>Shuai Lyu</strong>, Guoxin Zhang, Ruiling Gao, SiHao He, Ping Zong, Zhonghong Ou, Yifan Zhu</div>
     <div class="paper-meta"><em>AAAI 2027 Conference Submission</em> · Program Committee recommendation: Accept</div>
@@ -83,7 +83,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">Multi-Branch Policy Optimization for Multimodal Reasoning via Sibling-Relative Advantage Estimation</div>
-      <span class="paper-badge">ACM MM 2026 · Oral</span>
+      <span class="paper-badge">ACM MM 2026 · CCF-A · Oral</span>
     </div>
     <div class="paper-authors"><strong>Shuai Lyu*</strong>, <strong>Yuning Gong*</strong>, Ruiling Gao, Xiaoran Shang, Zhonghong Ou, Ping Zong, Yifan Zhu, Yuan Sun, Yang Qin, Peng Hu</div>
     <div class="paper-meta"><em>ACM International Conference on Multimedia (ACM MM 2026)</em> · Oral</div>
@@ -97,7 +97,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">TSVC: Tripartite Learning with Semantic Variation Consistency for Robust Image-Text Retrieval</div>
-      <span class="paper-badge">AAAI 2025</span>
+      <span class="paper-badge">AAAI 2025 · CCF-A</span>
     </div>
     <div class="paper-authors"><strong>Shuai Lyu</strong>, Zijing Tian, Zhonghong Ou, Yifan Zhu, Xiao Zhang, Qiankun Ha, Haoran Luo, Meina Song</div>
     <div class="paper-meta"><em>Proceedings of the AAAI Conference on Artificial Intelligence</em>, 39(18): 19269–19277, 2025</div>
@@ -111,7 +111,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">HEDP: A Hybrid Energy-Distance Prompt-based Framework for Domain Incremental Learning</div>
-      <span class="paper-badge">ICML 2026</span>
+      <span class="paper-badge">ICML 2026 · CCF-A</span>
     </div>
     <div class="paper-authors">Yu Feng, Zhen Tian, Haoran Luo, Xie Yu, Diancheng Cheng, Haoyue Zheng, <strong>Shuai Lyu</strong>, Ping Zong, Lianyuan Li, Xin Ge, Yifan Zhu</div>
     <div class="paper-meta"><em>International Conference on Machine Learning (ICML 2026)</em></div>
@@ -125,7 +125,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">CreBench: Human-Aligned Creativity Evaluation from Idea to Process to Product</div>
-      <span class="paper-badge">AAAI 2026</span>
+      <span class="paper-badge">AAAI 2026 · CCF-A</span>
     </div>
     <div class="paper-authors">Kaiwen Xue, Chenglong Li, Zhonghong Ou, Guoxin Zhang, Kaoyan Lu, <strong>Shuai Lyu</strong>, Yifan Zhu, Ping Zong, Junpeng Ding, Xinyu Liu, Qunlin Chen, Weiwei Qin, Yiran Shen, Jiayi Cen</div>
     <div class="paper-meta"><em>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2026)</em></div>
@@ -153,7 +153,7 @@ My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multim
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">LS-TGNN: Long and Short-Term Temporal Graph Neural Network for Session-Based Recommendation</div>
-      <span class="paper-badge">AAAI 2025</span>
+      <span class="paper-badge">AAAI 2025 · CCF-A</span>
     </div>
     <div class="paper-authors">Zhonghong Ou, Xiao Zhang, Yifan Zhu, <strong>Shuai Lyu</strong>, Jiahao Liu, Tu Ao</div>
     <div class="paper-meta"><em>Proceedings of the AAAI Conference on Artificial Intelligence</em>, 39(12): 12426–12434, 2025</div>
