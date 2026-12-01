@@ -10,11 +10,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hello everyone, my name is <strong>Shuai Lyu (吕帅)</strong>. I am a Ph.D. student at the School of Computer Science, <a href="https://www.bupt.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing University of Posts and Telecommunications (BUPT)</a>, supervised by Prof. Zhonghong Ou.
+I am a Ph.D. student at the School of Computer Science, <a href="https://www.bupt.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing University of Posts and Telecommunications (BUPT)</a>, advised by Prof. Zhonghong Ou.
 
-My research interests include <strong>multimodal large language models, reinforcement learning post-training, visual token efficiency, and cross-modal retrieval</strong>. I work on improving the reliability and efficiency of vision-language systems through branch-level policy optimization, answer-aware visual evidence selection, and robust image-text representation learning.
+My research focuses on <strong>multimodal large language models</strong>, particularly efficient and reliable multimodal reasoning. My research interests include reinforcement learning post-training, visual token selection and evidence replay, and cross-modal retrieval. I aim to improve the reasoning capabilities, efficiency, and reliability of vision-language models through effective policy optimization and evidence-aware modeling.
 
-My first-author research includes <strong>AAAI 2027</strong>, <strong>ACM Multimedia 2026 (Oral)</strong>, and <strong>AAAI 2025</strong>. My paper <strong>SQL-o1</strong> has also been accepted for publication in <em>ACM Transactions on Software Engineering and Methodology (TOSEM)</em>.
+My first-author papers have appeared at <strong>AAAI 2025</strong> and <strong>ACM Multimedia 2026 (Oral)</strong>, with additional papers accepted to <strong>AAAI 2027</strong> and <strong>ACM Transactions on Software Engineering and Methodology (TOSEM)</strong>.
 
 <span style="color: green;">If you have any questions about my work or are interested in collaboration, please feel free to contact me.</span>
 
