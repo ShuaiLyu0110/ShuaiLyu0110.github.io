@@ -14,13 +14,18 @@ Hello everyone, my name is <strong>Shuai Lyu (吕帅)</strong>. I am a Ph.D. stu
 
 My research interests include <strong>multimodal large language models, reinforcement learning post-training, visual token efficiency, and cross-modal retrieval</strong>. I work on improving the reliability and efficiency of vision-language systems through branch-level policy optimization, answer-aware visual evidence selection, and robust image-text representation learning.
 
-My first-author research includes <strong>ACM Multimedia 2026 (Oral)</strong> and <strong>AAAI 2025</strong>. My paper <strong>SQL-o1</strong> has also been accepted for publication in <em>ACM Transactions on Software Engineering and Methodology (TOSEM)</em>.
+My first-author research includes <strong>AAAI 2027 (Accept Recommendation)</strong>, <strong>ACM Multimedia 2026 (Oral)</strong>, and <strong>AAAI 2025</strong>. My paper <strong>SQL-o1</strong> has also been accepted for publication in <em>ACM Transactions on Software Engineering and Methodology (TOSEM)</em>.
 
 <span style="color: green;">If you have any questions about my work or are interested in collaboration, please feel free to contact me.</span>
 
 <h1 id="-news" class="section-heading"><span class="section-heading__emoji">🔥</span><span class="section-heading__text">News</span></h1>
 
 <div class="news-timeline">
+  <div class="news-item news-item--featured">
+    <div class="news-date">2026.12</div>
+    <div class="news-content">🎉 Our first-author paper <strong>PLD-Prune</strong> received an <strong>Accept</strong> recommendation from the AAAI 2027 Program Committee.</div>
+  </div>
+
   <div class="news-item news-item--featured">
     <div class="news-date">2026.10</div>
     <div class="news-content">🎉 Our paper <strong>SQL-o1</strong> has been accepted for publication in <em>ACM Transactions on Software Engineering and Methodology (TOSEM)</em>.</div>
@@ -50,6 +55,17 @@ My first-author research includes <strong>ACM Multimedia 2026 (Oral)</strong> an
 <h1 id="-publications" class="section-heading"><span class="section-heading__emoji">📝</span><span class="section-heading__text">Publications</span><span class="section-heading__note">* Equal contribution</span></h1>
 
 <div class="paper-list">
+  <article class="paper-item">
+    <div class="paper-header">
+      <div class="paper-title">PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition</div>
+      <span class="paper-badge">AAAI 2027 · Recommended Accept</span>
+    </div>
+    <div class="paper-authors"><strong>Shuai Lyu</strong>, Guoxin Zhang, Ruiling Gao, SiHao He, Ping Zong, Zhonghong Ou, Yifan Zhu</div>
+    <div class="paper-meta"><em>AAAI 2027 Conference Submission</em> · Program Committee recommendation: Accept</div>
+    <p>Introduces a training-free visual token reduction framework that estimates signed source-level contributions from pseudo-label log probabilities, combining shallow-layer evidence anchoring, deep-layer complementary selection, and middle-layer logit decomposition to retain task-relevant visual tokens.</p>
+  </article>
+
+
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">SQL-o1: Automatic Text-to-SQL Program Synthesis via Self-Reward Heuristic Search</div>
