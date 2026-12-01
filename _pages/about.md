@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student at the School of Computer Science, <a href="https://www.bupt.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing University of Posts and Telecommunications (BUPT)</a>, advised by Prof. Zhonghong Ou.
+I am a Ph.D. student at the School of Computer Science, <a href="https://www.bupt.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing University of Posts and Telecommunications (BUPT)</a>, advised by <a href="https://teacher.bupt.edu.cn/ouzhonghong/en/index.htm" target="_blank" rel="noopener noreferrer">Prof. Zhonghong Ou</a> and <a href="https://zhuyf8899.github.io/" target="_blank" rel="noopener noreferrer">Prof. Yifan Zhu</a>.
 
 My research focuses on <strong>multimodal large language models</strong>, particularly efficient and reliable multimodal reasoning. My research interests include reinforcement learning post-training, visual token selection and evidence replay, and cross-modal retrieval. I aim to improve the reasoning capabilities, efficiency, and reliability of vision-language models through effective policy optimization and evidence-aware modeling.
 
