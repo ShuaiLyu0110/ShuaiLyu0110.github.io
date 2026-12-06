@@ -32,7 +32,7 @@ My first-author papers have appeared at <strong>AAAI 2025</strong> and <strong>A
   </div>
   <div class="news-item news-item--featured">
     <div class="news-date">2026.08</div>
-    <div class="news-content">🎉 Our paper <strong>MBPO</strong> was accepted to ACM Multimedia 2026 as an <strong>Oral</strong> paper.</div>
+    <div class="news-content">🎉 Our paper <strong>MBPO</strong> was accepted to ACM Multimedia 2026 as an <strong>Oral</strong> paper (Top 2.1%).</div>
   </div>
   <div class="news-item">
     <div class="news-date">2026.07</div>
