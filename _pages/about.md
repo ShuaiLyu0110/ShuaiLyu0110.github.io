@@ -23,7 +23,7 @@ My first-author papers have appeared at <strong>AAAI 2025</strong> and <strong>A
 <div class="news-timeline">
   <div class="news-item news-item--featured">
     <div class="news-date">2026.12</div>
-    <div class="news-content">🎉 Our paper <strong>PLD-Prune</strong> was accepted to <strong>AAAI 2027</strong>.</div>
+    <div class="news-content">🎉 Our paper <strong>PLD-Prune</strong> was accepted to <strong>AAAI 2027</strong> (Main Technical Track, acceptance rate <strong>13.2%</strong>)!</div>
   </div>
 
   <div class="news-item news-item--featured">
