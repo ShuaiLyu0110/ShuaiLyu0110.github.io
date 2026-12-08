@@ -63,6 +63,9 @@ My first-author papers have appeared at <strong>AAAI 2025</strong> and <strong>A
     <div class="paper-authors"><strong>Shuai Lyu</strong>, Guoxin Zhang, Ruiling Gao, SiHao He, Ping Zong, Zhonghong Ou, Yifan Zhu</div>
     <div class="paper-meta"><em>AAAI 2027 Conference Submission</em> · Program Committee recommendation: Accept</div>
     <p>Introduces a training-free visual token reduction framework that estimates signed source-level contributions from pseudo-label log probabilities, combining shallow-layer evidence anchoring, deep-layer complementary selection, and middle-layer logit decomposition to retain task-relevant visual tokens.</p>
+    <div class="paper-links">
+      <a href="https://arxiv.org/pdf/2612.10826" target="_blank" rel="noopener noreferrer">Paper (arXiv)</a>
+    </div>
   </article>
 
 
