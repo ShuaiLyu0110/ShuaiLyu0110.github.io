@@ -1954,3 +1954,21 @@ a:focus-visible {
     height: 0;
     overflow: hidden;
 }
+
+
+/* Disabled publication link (e.g., code not yet released) */
+.paper-links .paper-link-button.is-disabled,
+.paper-links .paper-link-button.is-disabled:hover {
+    background: #f1f5f9;
+    border-color: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+    text-decoration: none;
+}
+
+[data-theme="dark"] .paper-links .paper-link-button.is-disabled,
+[data-theme="dark"] .paper-links .paper-link-button.is-disabled:hover {
+    background: #2b3548;
+    border-color: #3b465b;
+    color: #8491a5;
+}
